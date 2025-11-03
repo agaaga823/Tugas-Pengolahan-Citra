@@ -1,0 +1,46 @@
+/* Tombol Action Modern */
+.btn-action {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-action i {
+  transition: transform 0.3s ease;
+}
+
+/* Hover efek */
+.btn-action:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Variasi warna modern */
+.btn-grayscale {
+  background: linear-gradient(135deg, #6c757d, #495057);
+}
+.btn-negative {
+  background: linear-gradient(135deg, #dc3545, #b02a37);
+}
+.btn-blur {
+  background: linear-gradient(135deg, #ffc107, #e0a800);
+  color: #212529;
+}
+.btn-noise {
+  background: linear-gradient(135deg, #6c757d, #343a40);
+}
+
+/* Tambahan efek icon saat hover */
+.btn-action:hover i {
+  transform: rotate(15deg) scale(1.2);
+}
